@@ -1,4 +1,4 @@
-#phaser notes
+# phaser notes
 ## image
 * this.add.image(x, y, texture)
 ## rectangle
