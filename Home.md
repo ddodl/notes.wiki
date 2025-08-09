@@ -2,7 +2,8 @@
 ## image
 * `this.add.image(x, y, texture)`
 ## rectangle
-* `this.add.rectangle(10, 10, 100, 200).setStrokeStyle(2, 0x00ff00).setOrigin(0,0).setFillStyle(0x000000)`
+* `this.add.rectangle(10, 10, 100, 200)`
+  * `.setOrigin(0)`
   * `.setStrokeStyle(2, 0x00ff00)`
   * `.setFillStyle(0x000000)`
 
