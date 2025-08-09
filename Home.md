@@ -9,7 +9,8 @@
 
 ## bitmap font
 * `this.load.bitmapFont('pixelfont', 'assets/asdf.png', 'assets/asdf.xml');`
-* `this.add.bitmapText(690, 100, 'pixelfont', "", 30)`
+* `this.add.bitmapText(690, 100, 'pixelfont', "hello", 30)`
+  * `.setTint(0x00ff00)`
 # multi
 * playit gg
 
