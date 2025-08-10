@@ -21,6 +21,8 @@ Phaser.Actions.GridAlign(cards, {
             y: 10,
         })
 ```
+## changing scene
+* `this.scene.start("BattleScene")`
 ## container custom class
 ```
 class Card extends Phaser.GameObjects.Container {
