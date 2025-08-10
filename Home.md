@@ -23,7 +23,6 @@ Phaser.Actions.GridAlign(cards, {
 ```
 ## changing scene
 * `this.scene.start("BattleScene")`
-### change background color
 * `this.cameras.main.setBackgroundColor(0x00ff00);`
 ## container custom class
 ```
