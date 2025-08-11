@@ -6,6 +6,8 @@
   * `.setOrigin(0)`
   * `.setStrokeStyle(2, 0x00ff00)`
   * `.setFillStyle(0x000000)`
+## interactive
+* `rect.setInteractive({ useHandCursor: true }).on("pointerdown", () => {})`
 ## bitmap font
 * `this.load.bitmapFont('pixelfont', 'assets/asdf.png', 'assets/asdf.xml');`
 * `this.add.bitmapText(690, 100, 'pixelfont', "hello", 30)`
