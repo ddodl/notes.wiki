@@ -1,5 +1,7 @@
 ```mermaid
 graph LR
-a --> b
-b --> c
+start --> pickFirst
+pickFirst --> updateBoard
+updateBoard --> chooseTarget
+chooseTarget --> attack
 ```
