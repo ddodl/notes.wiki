@@ -18,8 +18,9 @@ var timer = this.time.addEvent({
 });
 ```
 ## physics
-### world bounds
 * `.setCollideWorldBounds(true);`
+* `grass.setBounce(1)`
+
 ## bitmap font
 * `this.load.bitmapFont('pixelfont', 'assets/asdf.png', 'assets/asdf.xml');`
 * `this.add.bitmapText(690, 100, 'pixelfont', "hello", 30)`
