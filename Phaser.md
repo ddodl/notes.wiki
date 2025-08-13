@@ -16,6 +16,7 @@ var timer = this.time.addEvent({
   loop: true,
 });
 ```
+* `timer.paused = true;`
 ## physics
 * `.setCollideWorldBounds(true);`
 * `grass.setBounce(1)`
