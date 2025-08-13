@@ -12,8 +12,7 @@
 var timer = this.time.addEvent({
   delay: 500, // ms
   callback: callback,
-  //args: [],
-  callbackScope: thisArg,
+  startAt: 500,
   loop: true,
 });
 ```
