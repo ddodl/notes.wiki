@@ -24,6 +24,7 @@ var timer = this.time.addEvent({
 * `.body.setCircle(7, 27, 38)`
   * `.body.setCircle(5, 29, 40)`
 * `this.physics.add.collider(objectsA, objectsB, callback);`
+  * if no collision needed: `this.physics.add.overlap(objectsA, objectsB, callback);`
 * `this.physics.add.group()`
 
 ## bitmap font
