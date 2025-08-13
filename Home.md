@@ -8,6 +8,16 @@
   * `.setFillStyle(0x000000)`
 ## interactive
 * `rect.setInteractive({ useHandCursor: true }).on("pointerdown", () => {})`
+## timer
+```
+var timer = this.time.addEvent({
+  delay: 500, // ms
+  callback: callback,
+  //args: [],
+  callbackScope: thisArg,
+  loop: true,
+});
+```
 ## bitmap font
 * `this.load.bitmapFont('pixelfont', 'assets/asdf.png', 'assets/asdf.xml');`
 * `this.add.bitmapText(690, 100, 'pixelfont', "hello", 30)`
