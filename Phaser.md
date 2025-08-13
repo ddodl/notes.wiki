@@ -23,6 +23,7 @@ var timer = this.time.addEvent({
 * `scene.physics.add.existing(this)`
 * `.body.setCircle(7, 27, 38)`
   * `.body.setCircle(5, 29, 40)`
+* `this.physics.add.collider(objectsA, objectsB, callback);`
 
 ## bitmap font
 * `this.load.bitmapFont('pixelfont', 'assets/asdf.png', 'assets/asdf.xml');`
