@@ -1,4 +1,3 @@
-# phaser
 ## image
 * `this.add.image(x, y, texture)`
 ## rectangle
@@ -18,6 +17,9 @@ var timer = this.time.addEvent({
   loop: true,
 });
 ```
+## physics
+### world bounds
+* `.setCollideWorldBounds(true);`
 ## bitmap font
 * `this.load.bitmapFont('pixelfont', 'assets/asdf.png', 'assets/asdf.xml');`
 * `this.add.bitmapText(690, 100, 'pixelfont', "hello", 30)`
