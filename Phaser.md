@@ -21,6 +21,8 @@ var timer = this.time.addEvent({
 * `.setCollideWorldBounds(true);`
 * `grass.setBounce(1)`
 * `scene.physics.add.existing(this)`
+* `.body.setCircle(7, 27, 38)`
+  * `.body.setCircle(5, 29, 40)`
 
 ## bitmap font
 * `this.load.bitmapFont('pixelfont', 'assets/asdf.png', 'assets/asdf.xml');`
