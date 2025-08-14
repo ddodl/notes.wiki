@@ -1,11 +1,9 @@
 ```mermaid
 graph LR
-start --> pickFirst
-pickFirst --> updateBoard
-updateBoard --> chooseTarget
-updateBoard-->|both 0 attack|End
-chooseTarget --> attack
-attack --> updateBoard
-updateBoard-->|team destroyed|End
-updateBoard-->|0 attack = skip turn|updateBoard
+createBoard --> End
+createBoard --> choose_AtkDef_Player
+choose_AtkDef_Player --> no_attack_minions
+no_attack_minions --> choose_AtkDef_Player
+choose_AtkDef_Player --> battle
+battle --> End
 ```
